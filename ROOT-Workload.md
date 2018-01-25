@@ -23,5 +23,6 @@ rootUtils.translateOffsetsToBaskets(allBaskets, readVectors, transReadVectors );
 This is all done in:
 
 ```
-.x root/src/translate_offsets_to_baskets.cpp("./2AC36403-8E7E-E711-A599-02163E01366D.root", "Events", "bottom-branch", "test")
+.x root/src/translate_offsets_to_baskets.cpp("./2AC36403-8E7E-E711-A599-02163E01366D.root", "", "full-path", "./cmsdump.outerr")
 ```
+
