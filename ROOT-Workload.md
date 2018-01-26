@@ -23,6 +23,27 @@ rootUtils.translateOffsetsToBaskets(allBaskets, readVectors, transReadVectors );
 This is all done in:
 
 ```
+# get translated baskets
 .x root/src/translate_offsets_to_baskets.cpp("./2AC36403-8E7E-E711-A599-02163E01366D.root", "", "full-path", "./cmsdump.outerr")
+
+# filter
+grep  -v "READ" translated_baskets.txt > branchListFile.txt
+sed -i '1,2d' branchListFile.txt
 ```
 
+### Setup 1: Read from ROOT File
+
+Read the branches with:
+
+```
+.x root/src/read_baskets_from_ROOT.cpp ("branchListFile.txt")
+```
+
+### Setup 3: Read from na
+
+Read the ROOT file and generate the namespace:
+
+```
+.x root/src/write_baskets_to_file.cpp("./2AC36403-8E7E-E711-A599-02163E01366D.root")
+.x root/src/read_baskets_from_file.cpp ("branchListFile.txt")
+```
