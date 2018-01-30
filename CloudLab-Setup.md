@@ -2,6 +2,7 @@
 sudo sed -i "s/#   StrictHostKeyChecking ask/StrictHostKeyChecking no/g" /etc/ssh/ssh_config 
 sudo mkfs.ext4 /dev/sdb; sudo mkdir /mnt/disk; sudo mount /dev/sdb /mnt/disk/
 sudo chown -R msevilla:cephfs-PG0 /tmp/*
+sudo chown msevilla:cephfs-PG0 /mnt/disk; cd /mnt/disk
 mv /tmp/paulocto-popper/ .
 git config --global user.email "mikesevilla3@gmail.com"; git config --global user.name "Michael Sevilla"; git config --global core.editor vim
 cd pipelines/baseline-rados/
