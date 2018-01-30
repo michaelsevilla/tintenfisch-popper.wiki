@@ -5,7 +5,7 @@ sudo chown -R msevilla:cephfs-PG0 /tmp/*
 sudo chown msevilla:cephfs-PG0 /mnt/disk; cd /mnt/disk
 mv /tmp/paulocto-popper/ .
 git config --global user.email "mikesevilla3@gmail.com"; git config --global user.name "Michael Sevilla"; git config --global core.editor vim
-cd pipelines/baseline-rados/
+cd paulocto-popper/pipelines/baseline-rados/
 ifconfig | grep -B2 "10\.1\.1"
 vim vars.yml 
 vim hosts 
