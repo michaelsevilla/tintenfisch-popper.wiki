@@ -10,3 +10,11 @@ ifconfig | grep -B2 "10\.1\.1"
 vim vars.yml 
 vim hosts 
 ```
+
+```bash
+cp setup.sh node-5:/tmp/setup.sh
+ssh node-5 /tmp/setup.sh
+/tmp/setup.sh <username> <password>
+sudo mkfs.ext4 /dev/sdb; sudo mkdir /etc/ceph; sudo mount /dev/sdb /etc/ceph
+
+```
