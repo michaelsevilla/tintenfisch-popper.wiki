@@ -12,8 +12,8 @@ vim hosts
 ```
 
 ```bash
-sudo mkfs.ext4 /dev/sdb; sudo mkdir /etc/ceph; sudo mount /dev/sdb /etc/ceph
 scp setup.sh node-5:/tmp/setup.sh
-ssh node-5 /tmp/setup.sh
+ssh node-5
+sudo mkfs.ext4 /dev/sdb; sudo mkdir /etc/ceph; sudo mount /dev/sdb /etc/ceph
 /tmp/setup.sh <username> <password>
 ```
