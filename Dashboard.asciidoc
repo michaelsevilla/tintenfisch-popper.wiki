@@ -1,0 +1,53 @@
+[
+  {
+    "target": [
+      "node-4.mds_server.req_open",
+      "node-4.mds_server.req_mkdir",
+      "node-4.mds_server.req_create"
+    ],
+    "drawNullAsZero": "true",
+    "title": "MDS Requests"
+  },
+  {
+    "target": [
+      "node-4.mds_server.req_lookupname",
+      "node-4.mds_server.req_lookupino",
+      "node-4.mds_server.req_lookup",
+      "node-4.mds_server.req_link",
+      "node-4.mds_server.req_getfilelock",
+      "node-4.mds_server.req_getattr"
+    ],
+    "drawNullAsZero": "true",
+    "title": "MDS Requests"
+  },
+  {
+    "target": [
+      "node-1.cputotals.user",
+      "node-2.cputotals.user",
+      "node-3.cputotals.user",
+      "node-4.cputotals.user"
+    ],
+    "drawNullAsZero": "true",
+    "title": "CPU Utilization"
+  },
+  {
+    "target": [
+      "node-1.nettotals.kbin",
+      "node-2.nettotals.kbin",
+      "node-3.nettotals.kbin",
+      "node-4.nettotals.kbin"
+    ],
+    "drawNullAsZero": "true",
+    "title": "Network In"
+  },
+  {
+    "target": [
+      "node-1.nettotals.kbout",
+      "node-2.nettotals.kbout",
+      "node-3.nettotals.kbout",
+      "node-4.nettotals.kbout"
+    ],
+    "drawNullAsZero": "true",
+    "title": "Network Out"
+  }
+]
