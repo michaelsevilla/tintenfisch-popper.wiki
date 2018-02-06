@@ -1,12 +1,17 @@
 ```
+[
   {
     "target": [
+      "secondYAxis(job.ext4)",
+      "secondYAxis(job.cephfs)",
       "node-4.mds_server.req_open",
       "node-4.mds_server.req_mkdir",
-      "node-4.mds_server.req_create"
+      "node-4.mds_server.req_create",
+      "secondYAxis(job.fpb_cephfs)"
     ],
     "drawNullAsZero": "true",
-    "title": "MDS Requests"
+    "title": "MDS Requests",
+    "yMaxRight": "2"
   },
   {
     "target": [
