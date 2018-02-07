@@ -37,10 +37,10 @@
       "node-1.cputotals.user",
       "node-2.cputotals.user",
       "node-3.cputotals.user",
-      "node-4.cputotals.user"
+      "node-5.cputotals.user"
     ],
     "drawNullAsZero": "true",
-    "title": "CPU Utilization",
+    "title": "Client/OSCPU Utilization",
     "yMaxRight": "2"
   },
   {
