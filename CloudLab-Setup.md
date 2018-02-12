@@ -1,4 +1,4 @@
-Deploy Cloudlab nodes using the [CephFS Profile](https://www.cloudlab.us/show-profile.php?uuid=d4b7a123-ad6d-11e7-9b1e-90e2ba22fee4) and push keys when they finish deploying. Log into the head node and do some last-minute configurations:
+Deploy Cloudlab nodes using the [CephFS Profile](https://www.cloudlab.us/p/314a08f4-0523-11e8-b222-90e2ba22fee4) and push keys when they finish deploying. Log into the head node and do some last-minute configurations:
 
 ```bash
 sudo sed -i "s/#   StrictHostKeyChecking ask/StrictHostKeyChecking no/g" /etc/ssh/ssh_config 
