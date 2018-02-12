@@ -1,4 +1,4 @@
-Deploy Cloudlab nodes using the [CephFS Profile](https://www.cloudlab.us/p/314a08f4-0523-11e8-b222-90e2ba22fee4).  These nodes automatically install Docker on bootup, using our [install](https://github.com/michaelsevilla/paulocto-popper/blob/master/pipelines/baseline-rados/docker/cloudlab/install.sh) script. After the nodes finish booting (i.e. their status on the CloudLab GUI read as `READY`), push your SSH keys using `pushkeys.sh` convenience script:
+Deploy Cloudlab nodes using the [CephFS Profile](https://www.cloudlab.us/p/314a08f4-0523-11e8-b222-90e2ba22fee4).  These nodes automatically install Docker on bootup, using our [install](https://github.com/michaelsevilla/paulocto-popper/blob/master/pipelines/baseline-rados/docker/cloudlab/install.sh) script. After the nodes finish booting (i.e. their status on the CloudLab GUI read as `READY`), push your SSH keys using our `pushkeys.sh` convenience script:
 
 ```bash
 wget https://raw.githubusercontent.com/michaelsevilla/paulocto-popper/master/pipelines/baseline-rados/docker/cloudlab/pushkeys.sh
